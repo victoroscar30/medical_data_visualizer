@@ -40,6 +40,7 @@ def draw_cat_plot():
                 hue="value",
                 data = df_cat,
                 kind= "bar")
+    g.set(xlabel="variable")
     # 8
     fig = g.figure
 
